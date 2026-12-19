@@ -114,7 +114,8 @@ header{
   color:#1c8a61;opacity:.3;
   mask-image:linear-gradient(180deg,transparent,#000 16%,#000 84%,transparent)}
 .mtx span{position:absolute;top:0;white-space:pre;writing-mode:vertical-rl;text-orientation:upright;
-  animation:mtxfall var(--t,60s) linear infinite;animation-delay:var(--d,0s)}
+  animation-name:mtxfall;animation-timing-function:linear;animation-iteration-count:infinite;
+  animation-duration:calc(var(--t,60s) * 2);animation-delay:var(--d,0s)}
 @keyframes mtxfall{from{transform:translateY(-50%)}to{transform:translateY(0)}}
 @media(max-width:620px){
   .board>.mtx{opacity:.22}
