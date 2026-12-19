@@ -312,3 +312,15 @@ details p{margin-top:10px;font-size:17px;line-height:1.95}
 .step-live{background:#fff;border-color:#cfe8dd}
 .step-live .n{color:var(--green)}
 .step-live .btn{margin-top:12px}
+
+.livelink{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-size:14.5px;color:var(--green)}
+.livelink:hover{text-decoration:underline}
+.band .actions{flex-wrap:wrap}
+@media(max-width:620px){
+  .band{padding-block:30px}
+  .band .inner{gap:18px}
+  .band .actions{gap:10px}
+  .band .actions .btn{width:100%}
+  .watchstrip{gap:8px;margin-top:14px}
+  .watchstrip .hint{flex-basis:100%}
+}
