@@ -189,7 +189,7 @@ footer{background:#fbfdfc;border-top:1px solid var(--line);padding-block:56px 26
 
 /* page hero (inner pages) */
 .phero{position:relative;overflow:hidden;padding-block:clamp(40px,5vw,68px);border-bottom:1px solid var(--line);background:linear-gradient(180deg,#fff,#f8fbf9)}
-.phero::after{content:"";position:absolute;inset-inline-end:4%;top:50%;width:clamp(150px,18vw,240px);height:clamp(150px,18vw,240px);transform:translateY(-50%);background:url(../img/mark.svg) no-repeat center/contain;opacity:.05;pointer-events:none}
+.phero::after{content:"";position:absolute;left:4%;right:auto;top:50%;width:clamp(150px,18vw,240px);height:clamp(150px,18vw,240px);transform:translateY(-50%);background:url(../img/mark.svg) no-repeat center/contain;opacity:.05;pointer-events:none}
 .phero .wrap{position:relative;z-index:1}
 .phero h1{max-width:24ch}
 .phero .lead{margin-top:14px}
