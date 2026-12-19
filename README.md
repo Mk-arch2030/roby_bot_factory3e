@@ -6,7 +6,7 @@
 - كل أسماء الملفات والمسارات lowercase عمدًا (الفيسبوك لا يعرض أسماء المواقع التي فيها حروف كبيرة).
 
 ## الصفحات
-`index.html` الرئيسية · `products.html` المنتجات · `clinic.html` عيادة الروبي · `dialysis.html` وحدة الغسيل الكلوي · `dialysis-center.html` مركز الكلى (و`kidney.html` تحويل للصفحة دي) · `anas.html` عيادة أنس · `pos.html` السوبر ماركت · `about.html` من نحن · `how.html` كيف تطلب · `faq.html` الأسئلة الشائعة · `contact.html` تواصل · `privacy.html` الخصوصية · `terms.html` الشروط · `404.html`
+`index.html` الرئيسية · `products.html` المنتجات · `clinic.html` عيادة الروبي · `dialysis.html` وحدة الغسيل الكلوي · `kidney.html` مركز الكلى (و`dialysis-center.html` تحويل للصفحة دي) · `anas.html` عيادة أنس · `pos.html` السوبر ماركت · `about.html` من نحن · `how.html` كيف تطلب · `faq.html` الأسئلة الشائعة · `contact.html` تواصل · `privacy.html` الخصوصية · `terms.html` الشروط · `404.html`
 
 ## قواعد ثابتة
 - كل ما في الموقع ديمو. لا أسعار، ولا بيع، ولا دفع، ولا نموذج يجمع بيانات.
