@@ -371,3 +371,5 @@ details p{margin-top:10px;font-size:17px;line-height:1.95}
 .sidenote{margin-top:16px;font-size:16px;color:var(--ink3)}
 .sidenote a{color:var(--green,#0f7a55);text-decoration:underline;text-underline-offset:3px}
 @media(max-width:620px){.step-live p,.step-live h3{flex:1 1 100%}}
+.skip{position:absolute;right:-9999px;top:8px;z-index:99;background:var(--green,#0f7a55);color:#fff;padding:10px 16px;border-radius:10px;font-size:15px}
+.skip:focus{right:12px}
