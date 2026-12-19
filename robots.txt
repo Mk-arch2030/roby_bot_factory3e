@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mk-arch2030.github.io/roby_bot_factory3e/sitemap.xml
