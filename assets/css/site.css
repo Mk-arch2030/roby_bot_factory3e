@@ -109,6 +109,17 @@ header{
   background-size:9px 9px,9px 9px,45px 45px,45px 45px;
   mask-image:linear-gradient(180deg,rgba(0,0,0,.9),rgba(0,0,0,.55))}
 .board>*{position:relative;z-index:1}
+.board>.mtx{z-index:0;position:absolute;inset:0;overflow:hidden;pointer-events:none;
+  font-family:"Unbounded",ui-monospace,monospace;font-size:10.5px;line-height:1.95;letter-spacing:.18em;
+  color:#1c8a61;opacity:.3;
+  mask-image:linear-gradient(180deg,transparent,#000 16%,#000 84%,transparent)}
+.mtx span{position:absolute;top:0;white-space:pre;writing-mode:vertical-rl;text-orientation:upright;
+  animation:mtxfall var(--t,60s) linear infinite;animation-delay:var(--d,0s)}
+@keyframes mtxfall{from{transform:translateY(-50%)}to{transform:translateY(0)}}
+@media(max-width:620px){
+  .board>.mtx{opacity:.22}
+  .mtx span:nth-child(even){display:none}
+}
 .board .top .block{display:inline-flex;align-items:center;gap:10px}
 .sealmini{width:30px;height:34px;flex:none;filter:drop-shadow(0 2px 3px rgba(0,0,0,.45))}
 .board .top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px}
@@ -129,7 +140,7 @@ header{
   animation:ecgslide .7317s linear infinite}
 .ecg{fill:none;stroke:#2ee59d;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;
   filter:drop-shadow(0 0 3.5px rgba(46,229,157,.65))}
-@keyframes ecgslide{to{transform:translateX(-25%)}}
+@keyframes ecgslide{from{transform:translateX(-25%)}to{transform:translateX(0)}}
 .mon-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:6px 2px 0;
   font-family:"Reem Kufi",sans-serif;font-size:10.5px;letter-spacing:.12em;color:#63ab8f;direction:ltr;
   border-top:1px solid rgba(46,229,157,.16)}
