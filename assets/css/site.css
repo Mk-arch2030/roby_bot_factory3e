@@ -374,3 +374,48 @@ details p{margin-top:10px;font-size:17px;line-height:1.95}
 @media(max-width:620px){.step-live p,.step-live h3{flex:1 1 100%}}
 .skip{position:absolute;right:-9999px;top:8px;z-index:99;background:var(--green,#0f7a55);color:#fff;padding:10px 16px;border-radius:10px;font-size:15px}
 .skip:focus{right:12px}
+
+/* ---------- product art: each product page carries its own mark image ----------
+   The Drive marks are light-ground line art, so they sit as a paper layer:
+   once in the page hero (multiply, so the near-white ground disappears and only
+   the linework lands on the page), once faint in the closing band.
+   Purely decorative: CSS background, no alt text, never over a text block's
+   contrast budget. Each page picks its art with an art-* class on the section. */
+/* per-page art source, declared here so the relative path resolves from this file */
+.art-clinic{--art:url(../img/wm-clinic.jpg)}
+.art-dialysis{--art:url(../img/wm-dialysis.jpg)}
+.art-lab{--art:url(../img/wm-lab.jpg)}
+.art-pos{--art:url(../img/wm-pos.jpg)}
+.art-shipping{--art:url(../img/wm-shipping.jpg)}
+.phero.has-art{background:linear-gradient(180deg,#fff 0%,#fbfdfc 55%,#f8fbf9 100%)}
+.phero.has-art::before{
+  content:"";position:absolute;top:0;bottom:0;left:0;
+  width:min(70%,960px);
+  background-image:var(--art);background-repeat:no-repeat;background-position:center;background-size:cover;
+  mix-blend-mode:multiply;opacity:.95;pointer-events:none;
+  -webkit-mask-image:linear-gradient(90deg,#000 0%,#000 38%,rgba(0,0,0,.45) 66%,transparent 94%);
+  mask-image:linear-gradient(90deg,#000 0%,#000 38%,rgba(0,0,0,.45) 66%,transparent 94%);
+}
+/* soft top/bottom fade so the art dissolves into the page instead of stopping at a border */
+.phero.has-art::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg,rgba(255,255,255,.92) 0%,rgba(255,255,255,0) 24%,rgba(255,255,255,0) 72%,rgba(255,255,255,.95) 100%);
+}
+.band.has-art{position:relative;overflow:hidden}
+.band.has-art::before{
+  content:"";position:absolute;inset:0;
+  background-image:var(--art);background-repeat:no-repeat;background-position:center 45%;background-size:cover;
+  mix-blend-mode:multiply;opacity:.26;pointer-events:none;
+  -webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 40%,#000 72%,transparent 100%);
+  mask-image:linear-gradient(180deg,transparent 0%,#000 40%,#000 72%,transparent 100%);
+}
+.band.has-art .inner{position:relative;z-index:1}
+@media(max-width:1000px){
+  .phero.has-art::before{width:100%;opacity:.55;background-position:center 58%;
+    -webkit-mask-image:linear-gradient(90deg,#000 0%,#000 60%,transparent 100%);
+    mask-image:linear-gradient(90deg,#000 0%,#000 60%,transparent 100%);}
+}
+@media(max-width:620px){
+  .phero.has-art::before{opacity:.34;background-position:center 60%}
+  .band.has-art::before{opacity:.2}
+}
