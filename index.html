@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Reem+Kufi:wght@400;500;600&family=Unbounded:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/site.css?v=28">
+<link rel="stylesheet" href="assets/css/site.css?v=29">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"ROBY Bot Factory","alternateName":"مصنع الروبي","url":"https://mk-arch2030.github.io/roby_bot_factory3e/","logo":"https://mk-arch2030.github.io/roby_bot_factory3e/assets/img/mark.svg","email":"abozoz2013.mk@gmail.com","description":"أنظمة برمجية صغيرة للعيادات ووحدات الغسيل الكلوي والمعامل والكاشير."}</script>
 </head>
 <body>
@@ -60,14 +60,15 @@
   <polygon points="100,6 188,56 188,174 100,224 12,174 12,56" fill="#0a5c40" stroke="#c9a463" stroke-width="9"/>
   <text x="100" y="140" text-anchor="middle" font-family="Unbounded,sans-serif" font-weight="700" font-size="72" fill="#f0e2c0">RBF</text>
 </svg><b>SYSTEM STATUS</b></span><span class="live"><i></i>LIVE</span></div>
-      <div class="pulsebox"><svg class="ecg" viewBox="0 0 1000 260" preserveAspectRatio="none" role="img" aria-label="موجة قلب كاملة P-QRS-T، ٨٢ نبضة في الدقيقة" style="direction:ltr;unicode-bidi:isolate">
-  <defs><path id="ecgBeat" vector-effect="non-scaling-stroke" d="M20 205H300C320 205 330 180 352 180C374 180 384 205 404 205H436L452 217L510 142Q575 112 606 42V188Q606 208 626 208H664L680 221L696 205H736C756 205 766 180 796 180C826 180 836 205 856 205H975"/></defs>
-  <g class="ecgtrace">
-    <use href="#ecgBeat" x="-955"/><use href="#ecgBeat"/><use href="#ecgBeat" x="955"/><use href="#ecgBeat" x="1910"/>
-  </g>
-  <circle class="ecgdot" cx="980" cy="205" r="11"/>
-</svg></div>
-      <div class="hr"><span>HR 82 B/M</span><span>SINCE 2003</span></div>
+      <div class="monitor">
+        <div class="mon-head"><span class="mon-lead">ECG · LEAD II</span><span class="mon-hr"><svg class="mon-heart" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-7.5-4.7-9.6-9A5.6 5.6 0 0 1 12 6.4 5.6 5.6 0 0 1 21.6 12c-2.1 4.3-9.6 9-9.6 9z"/></svg><b>82</b><i>BPM</i></span></div>
+        <div class="mon-strip" role="img" aria-label="شاشة مونيتور قلب: موجة P-QRS-T حية تتزحلق باستمرار، ٨٢ نبضة في الدقيقة">
+          <svg class="ecg" viewBox="0 0 1440 96" preserveAspectRatio="none" aria-hidden="true" focusable="false" style="direction:ltr;unicode-bidi:isolate">
+            <path d="M0 76 H66 C74 76 76 62 88 62 C100 62 102 76 110 76 H168 L178 84 L192 13 L208 90 L216 76 H246 C258 76 262 56 286 56 C310 56 316 76 330 76 H360 M360 76 H426 C434 76 436 62 448 62 C460 62 462 76 470 76 H528 L538 84 L552 13 L568 90 L576 76 H606 C618 76 622 56 646 56 C670 56 676 76 690 76 H720 M720 76 H786 C794 76 796 62 808 62 C820 62 822 76 830 76 H888 L898 84 L912 13 L928 90 L936 76 H966 C978 76 982 56 1006 56 C1030 56 1036 76 1050 76 H1080 M1080 76 H1146 C1154 76 1156 62 1168 62 C1180 62 1182 76 1190 76 H1248 L1258 84 L1272 13 L1288 90 L1296 76 H1326 C1338 76 1342 56 1366 56 C1390 56 1396 76 1410 76 H1440"/>
+          </svg>
+        </div>
+        <div class="mon-foot"><span>SINCE 2003</span><span class="mon-sig">II · 25 mm/s · 10 mm/mV</span></div>
+      </div>
       <div class="rows">
         <div><span>حالة الشركة</span><b style="font-size:19px">قيد التأسيس</b></div>
         <div><span>النسخ المعروضة</span><b style="font-size:19px">ديمو</b></div>
