@@ -274,6 +274,8 @@ details p{margin-top:10px;font-size:17px;line-height:1.95}
 }
 @media(max-width:620px){
   body{font-size:18.5px}
+  .eyebrow{font-size:13px;letter-spacing:.08em}
+  .crumbs{font-size:14px}
   .wrap{padding:0 18px}
   .steps{grid-template-columns:1fr}
   .fgrid{grid-template-columns:1fr}
