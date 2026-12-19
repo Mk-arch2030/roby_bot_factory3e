@@ -288,3 +288,15 @@ details p{margin-top:10px;font-size:17px;line-height:1.95}
   *{animation:none!important;transition:none!important}
   .pulsepath{stroke-dashoffset:0}
 }
+
+/* live video */
+.livebar{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.live-inner{display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-block:22px}
+.live-txt b{font-family:"Reem Kufi",sans-serif;font-size:17px;color:var(--ink);display:block;margin-bottom:5px}
+.live-txt p{font-size:15.5px;color:var(--ink2);max-width:64ch}
+.watchstrip{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px}
+.watchstrip .lbl{font-family:"Reem Kufi",sans-serif;font-size:14px;color:var(--green);letter-spacing:.04em}
+.watchstrip a{font-size:14.5px;color:var(--ink2);border:1px solid #cfe8dd;background:var(--wash);border-radius:999px;padding:8px 15px;transition:color .15s,border-color .15s}
+.watchstrip a:hover{color:var(--green);border-color:#a9d8c6}
+.watchstrip .hint{font-size:13.5px;color:var(--ink3)}
+@media(max-width:620px){.live-inner{gap:14px}.live-inner .btn{width:100%}}
