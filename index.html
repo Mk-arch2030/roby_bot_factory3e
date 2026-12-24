@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Reem+Kufi:wght@400;500;600&family=Unbounded:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/site.css?v=39">
+<link rel="stylesheet" href="assets/css/site.css?v=40">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"ROBY Bot Factory","alternateName":"مصنع الروبي","url":"https://mk-arch2030.github.io/roby_bot_factory3e/","logo":"https://mk-arch2030.github.io/roby_bot_factory3e/assets/img/mark.svg","email":"abozoz2013.mk@gmail.com","description":"أنظمة برمجية صغيرة للعيادات ووحدات الغسيل الكلوي والمعامل والكاشير."}</script>
 </head>
 <body>
@@ -103,7 +103,7 @@
     </div>
 
     <div class="dtrywrap">
-      <a class="dtry" id="dtry" href="#demo" aria-controls="dpicks">
+      <a class="dtry" id="dtry" href="#demo" aria-controls="dlinks">
         <span class="dtry-row">
           <span class="dtry-go" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M9 6.1v11.8L19.2 12z"/></svg></span>
           <span class="dtry-main">
@@ -121,54 +121,34 @@
       <p class="dtry-hint">من غير تسجيل، ومن غير أي بيانات حقيقية.</p>
     </div>
 
-    <div class="dpicks" role="group" aria-label="اختار منتج للتجربة">
-      <a class="dpick is-on" id="dpick-unit" href="demo/roby-unit.html" data-demo="demo/roby-unit.html" data-name="وحدة الغسيل" data-shot="assets/img/demo-unit-wide.jpg" data-pshot="assets/img/demo-unit-phone.jpg">
+    <div class="dlinks" id="dlinks" role="group" aria-label="اختار منتج للتجربة">
+      <a class="dlink is-on" href="demo/roby-clinic.html">
+        <span class="pmk sm" aria-hidden="true" style="background:#0F6398">C</span>
+        <span class="dlink-n">عيادة روبي</span>
+        <span class="dlink-s"><i aria-hidden="true"></i>متاح دلوقتي</span>
+      </a>
+      <a class="dlink is-on" href="demo/roby-unit.html">
         <span class="pmk sm" aria-hidden="true" style="background:#E11D48">D</span>
-        <span class="dpick-t"><b>وحدة الغسيل</b><i><span class="dpick-dot" aria-hidden="true"></span>متاح دلوقتي</i></span>
+        <span class="dlink-n">وحدة الغسيل</span>
+        <span class="dlink-s"><i aria-hidden="true"></i>متاح دلوقتي</span>
       </a>
-      <a class="dpick is-on" id="dpick-lab" href="demo/newstar-lims.html" data-demo="demo/newstar-lims.html" data-name="معمل نيو ستار" data-shot="assets/img/demo-lab-wide.jpg" data-pshot="assets/img/demo-lab-phone.jpg">
+      <a class="dlink is-on" href="demo/newstar-lims.html">
         <span class="pmk sm" aria-hidden="true" style="background:#0B3B5C">N</span>
-        <span class="dpick-t"><b>معمل نيو ستار</b><i><span class="dpick-dot" aria-hidden="true"></span>متاح دلوقتي</i></span>
+        <span class="dlink-n">معمل نيو ستار</span>
+        <span class="dlink-s"><i aria-hidden="true"></i>متاح دلوقتي</span>
       </a>
-      <div class="dpick is-soon" aria-disabled="true">
+      <span class="dlink is-soon" aria-disabled="true">
         <span class="pmk sm" aria-hidden="true" style="background:#0E8570">Sh</span>
-        <span class="dpick-t"><b>شيبنج هب</b><i>قيد التجهيز</i></span>
-      </div>
-      <div class="dpick is-soon" aria-disabled="true">
+        <span class="dlink-n">شيبنج هب</span>
+        <span class="dlink-s">قيد التجهيز</span>
+      </span>
+      <span class="dlink is-soon" aria-disabled="true">
         <span class="pmk sm" aria-hidden="true" style="background:#1A8438">S</span>
-        <span class="dpick-t"><b>سوبر ماركت</b><i>قيد التجهيز</i></span>
-      </div>
+        <span class="dlink-n">سوبر ماركت</span>
+        <span class="dlink-s">قيد التجهيز</span>
+      </span>
     </div>
-
-    <div class="dstage" id="dstage">
-      <div class="dframe">
-        <div class="dbar">
-          <span class="ddots" aria-hidden="true"><i></i><i></i><i></i></span>
-          <span class="durl" dir="ltr">—</span>
-          <span class="dstat" id="dstat"><i aria-hidden="true"></i><span>جاهز</span></span>
-        </div>
-        <div class="dscreen" id="dscreen">
-          <div class="dboot" id="dboot" role="img" aria-label="شاشة الديمو — لسه فاضية">
-            <div class="dboot-veil">
-              <span class="dboot-lbl">الشاشة جاهزة</span>
-              <span class="dboot-hint">اختار منتج من الكروت فوق، والديمو يشتغل هنا</span>
-            </div>
-          </div>
-        </div>
-      </div>
-      <p class="dcap">الديمو شغّال جوه الصفحة نفسها. اللي لسه قيد التجهيز بيتفعّل واحد ورا التاني.</p>
-    </div>
-
-    <div class="dphone is-idle">
-      <a class="dshot" href="#demo" aria-label="ديمو المنتج المختار">
-        <span class="dshot-bar" aria-hidden="true"><i></i>DEMO</span>
-        <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="لقطة من ديمو المنتج المختار على الموبايل" width="390" height="760" loading="lazy" decoding="async">
-        <span class="dshot-fade" aria-hidden="true"></span>
-      </a>
-      <a class="btn btn-primary dphone-btn" href="#demo">جرّب بنفسك</a>
-    </div>
-  </div>
-</section>
+  </section>
 
 <section class="orig wash" id="originals">
   <div class="wrap">
