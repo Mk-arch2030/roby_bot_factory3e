@@ -16,36 +16,69 @@
   var stage = document.getElementById('dstage');
   var screen = document.getElementById('dscreen');
   if (!tryBtn || !stage || !screen) return;
-  var pick = document.getElementById('dpick-clinic');
   var boot = document.getElementById('dboot');
   var stat = document.getElementById('dstat');
+  var urlPill = stage.querySelector('.durl');
+  var cap = stage.querySelector('.dcap');
+  var dtrySub = tryBtn.querySelector('.dtry-s');
+  var phoneLink = document.querySelector('.dphone .dshot');
+  var phoneImg = document.querySelector('.dphone .dshot img');
+  var phoneBar = document.querySelector('.dphone .dshot-bar');
+  var phoneBtn = document.querySelector('.dphone-btn');
+  var picks = [].slice.call(document.querySelectorAll('.dpick.is-on'));
   var wide = window.matchMedia('(min-width: 1001px)');
-  var started = false;
+  var frame = null;
 
   function label(txt) {
     var s = stat && stat.querySelector('span');
     if (s) s.textContent = txt;
   }
 
+  function setCurrent(p) {
+    if (!p) return;
+    var demo = p.getAttribute('data-demo');
+    var name = p.getAttribute('data-name') || '';
+    var shot = p.getAttribute('data-shot');
+    var pshot = p.getAttribute('data-pshot');
+    picks.forEach(function (x) { x.classList.toggle('is-sel', x === p); });
+    if (urlPill) urlPill.textContent = demo;
+    if (boot && shot) boot.style.backgroundImage = 'url("' + shot + '")';
+    tryBtn.setAttribute('href', demo);
+    tryBtn.setAttribute('data-demo', demo);
+    if (dtrySub) dtrySub.innerHTML = '<i aria-hidden="true"></i>' + name + ' · ديمو مباشر، من غير تسجيل';
+    if (phoneLink) { phoneLink.setAttribute('href', demo); phoneLink.setAttribute('aria-label', 'افتح ديمو ' + name); }
+    if (phoneImg && pshot) { phoneImg.src = pshot; phoneImg.alt = 'لقطة من ديمو ' + name + ' على الموبايل'; }
+    if (phoneBar) phoneBar.innerHTML = '<i></i>DEMO · ' + name;
+    if (phoneBtn) phoneBtn.setAttribute('href', demo);
+    if (cap) cap.textContent = 'ديمو ' + name + ' شغّال جوه الصفحة نفسها. التلاتة الباقيين لسه قيد التجهيز.';
+  }
+
   function start(e) {
     /* on a phone the link itself opens the demo page: no iframe there */
     if (!wide.matches) return;
     if (e) e.preventDefault();
-    if (started) { stage.scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
-    started = true;
+    var demo = tryBtn.getAttribute('data-demo') || 'demo/roby-clinic.html';
+    picks.forEach(function (x) { x.classList.toggle('is-sel', x.getAttribute('data-demo') === demo); });
+    if (frame) {
+      if (frame.getAttribute('src') === demo) { stage.scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
+      if (boot) { boot.classList.remove('is-gone'); boot.classList.add('is-loading'); }
+      label('بيتحمّل');
+      frame.src = demo;
+      stage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      return;
+    }
 
-    var f = document.createElement('iframe');
-    f.src = tryBtn.getAttribute('data-demo') || 'demo/roby-clinic.html';
-    f.title = 'ديمو عيادة روبي';
-    f.loading = 'eager';
-    f.setAttribute('allow', 'clipboard-write');
-    f.addEventListener('load', function () {
+    frame = document.createElement('iframe');
+    frame.src = demo;
+    frame.title = 'ديمو';
+    frame.loading = 'eager';
+    frame.setAttribute('allow', 'clipboard-write');
+    frame.addEventListener('load', function () {
       if (boot) boot.classList.add('is-gone');
       if (stat) stat.classList.add('on');
       label('شغّال');
-      if (pick) pick.classList.add('is-sel');
     });
-    screen.appendChild(f);
+    screen.appendChild(frame);
 
     if (boot) {
       boot.classList.add('is-loading');
@@ -59,5 +92,12 @@
   }
 
   tryBtn.addEventListener('click', start);
-  if (pick) pick.addEventListener('click', start);
+  picks.forEach(function (p) {
+    p.addEventListener('click', function (e) {
+      if (!wide.matches) return; /* phones: the card is a plain link */
+      e.preventDefault();
+      setCurrent(p);
+      start();
+    });
+  });
 })();
