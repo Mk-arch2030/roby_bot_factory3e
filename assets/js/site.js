@@ -42,21 +42,24 @@
     picks.forEach(function (x) { x.classList.toggle('is-sel', x === p); });
     if (urlPill) urlPill.textContent = demo;
     if (boot && shot) boot.style.backgroundImage = 'url("' + shot + '")';
-    tryBtn.setAttribute('href', demo);
-    tryBtn.setAttribute('data-demo', demo);
     if (phoneLink) { phoneLink.setAttribute('href', demo); phoneLink.setAttribute('aria-label', 'افتح ديمو ' + name); }
     if (phoneImg && pshot) { phoneImg.src = pshot; phoneImg.alt = 'لقطة من ديمو ' + name + ' على الموبايل'; }
     if (phoneBar) phoneBar.innerHTML = '<i></i>DEMO · ' + name;
     if (phoneBtn) phoneBtn.setAttribute('href', demo);
-    if (cap) cap.textContent = 'ديمو ' + name + ' شغّال جوه الصفحة نفسها. التلاتة الباقيين لسه قيد التجهيز.';
+    if (cap) cap.textContent = 'ديمو ' + name + ' شغّال جوه الصفحة نفسها.';
   }
 
   function start(e) {
-    /* on a phone the link itself opens the demo page: no iframe there */
-    if (!wide.matches) return;
+    /* the big button is generic: it only takes the visitor down to the five cards */
     if (e) e.preventDefault();
-    var demo = tryBtn.getAttribute('data-demo') || 'demo/roby-clinic.html';
-    picks.forEach(function (x) { x.classList.toggle('is-sel', x.getAttribute('data-demo') === demo); });
+    var grid = document.querySelector('.dpicks');
+    if (grid) grid.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+
+  function load(p) {
+    var demo = p.getAttribute('data-demo');
+    if (!demo) return;
+    picks.forEach(function (x) { x.classList.toggle('is-sel', x === p); });
     if (frame) {
       if (frame.getAttribute('src') === demo) { stage.scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
       if (boot) { boot.classList.remove('is-gone'); boot.classList.add('is-loading'); }
@@ -92,10 +95,12 @@
   tryBtn.addEventListener('click', start);
   picks.forEach(function (p) {
     p.addEventListener('click', function (e) {
-      if (!wide.matches) return; /* phones: the card is a plain link */
       e.preventDefault();
       setCurrent(p);
-      start();
+      if (wide.matches) { load(p); return; }
+      /* phones: picking a product reveals its preview and its button */
+      var ph = document.querySelector('.dphone');
+      if (ph) { ph.classList.remove('is-idle'); ph.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
     });
   });
 })();
