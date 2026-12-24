@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Reem+Kufi:wght@400;500;600&family=Unbounded:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/site.css?v=32">
+<link rel="stylesheet" href="assets/css/site.css?v=34">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"ROBY Bot Factory","alternateName":"مصنع الروبي","url":"https://mk-arch2030.github.io/roby_bot_factory3e/","logo":"https://mk-arch2030.github.io/roby_bot_factory3e/assets/img/mark.svg","email":"abozoz2013.mk@gmail.com","description":"أنظمة برمجية صغيرة للعيادات ووحدات الغسيل الكلوي والمعامل والكاشير."}</script>
 </head>
 <body>
@@ -77,10 +77,10 @@
   <text x="100" y="140" text-anchor="middle" font-family="Unbounded,sans-serif" font-weight="700" font-size="72" fill="#f0e2c0">RBF</text>
 </svg><b>SYSTEM STATUS</b></span><span class="live"><i></i>LIVE</span></div>
       <div class="monitor">
-        <div class="mon-head"><span class="mon-lead">ECG · LEAD II</span><span class="mon-hr"><svg class="mon-heart" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-7.5-4.7-9.6-9A5.6 5.6 0 0 1 12 6.4 5.6 5.6 0 0 1 21.6 12c-2.1 4.3-9.6 9-9.6 9z"/></svg><b>82</b><i>BPM</i></span></div>
-        <div class="mon-strip" role="img" aria-label="شاشة مونيتور قلب: موجة P-QRS-T حية تتزحلق باستمرار، ٨٢ نبضة في الدقيقة">
+        <div class="mon-head"><span class="mon-lead">ECG · LEAD II</span><span class="mon-hr"><svg class="mon-heart" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-7.5-4.7-9.6-9A5.6 5.6 0 0 1 12 6.4 5.6 5.6 0 0 1 21.6 12c-2.1 4.3-9.6 9-9.6 9z"/></svg><b>48</b><i>BPM</i></span></div>
+        <div class="mon-strip" role="img" aria-label="شاشة مونيتور قلب: ضربة واحدة كاملة P ثم QRS ثم T تُرسم من أول الشاشة لآخرها ثم تعيد، ٤٨ نبضة في الدقيقة">
           <svg class="ecg" viewBox="0 0 1440 96" preserveAspectRatio="none" aria-hidden="true" focusable="false" style="direction:ltr;unicode-bidi:isolate">
-            <path d="M0 76 H66 C74 76 76 62 88 62 C100 62 102 76 110 76 H168 L178 84 L192 13 L208 90 L216 76 H246 C258 76 262 56 286 56 C310 56 316 76 330 76 H360 M360 76 H426 C434 76 436 62 448 62 C460 62 462 76 470 76 H528 L538 84 L552 13 L568 90 L576 76 H606 C618 76 622 56 646 56 C670 56 676 76 690 76 H720 M720 76 H786 C794 76 796 62 808 62 C820 62 822 76 830 76 H888 L898 84 L912 13 L928 90 L936 76 H966 C978 76 982 56 1006 56 C1030 56 1036 76 1050 76 H1080 M1080 76 H1146 C1154 76 1156 62 1168 62 C1180 62 1182 76 1190 76 H1248 L1258 84 L1272 13 L1288 90 L1296 76 H1326 C1338 76 1342 56 1366 56 C1390 56 1396 76 1410 76 H1440"/>
+            <path vector-effect="non-scaling-stroke" d="M0 76 H380 C394 76 398 64 410 64 C422 64 426 76 440 76 H630 L646 82 L664 20 L686 92 L700 76 H830 C846 76 852 58 870 58 C888 58 894 76 910 76 H1440"/>
           </svg>
         </div>
         <div class="mon-foot"><span>SINCE 2003</span><span class="mon-sig">II · 25 mm/s · 10 mm/mV</span></div>
@@ -93,6 +93,87 @@
     </aside>
   </div>
 </div></section>
+
+<section class="dsec" id="demo">
+  <div class="wrap">
+    <div class="dhead">
+      <div class="eyebrow center">TRY IT · LIVE DEMO</div>
+      <h2>جرّب بنفسك</h2>
+      <p class="dlead">اختار المنتج اللي يخصك، والنظام يفتح قدامك شغّال. ديمو حقيقي، مش صور ولا كلام.</p>
+    </div>
+
+    <div class="dtrywrap">
+      <a class="dtry" id="dtry" href="demo/roby-clinic.html" data-demo="demo/roby-clinic.html" aria-controls="dstage">
+        <span class="dtry-row">
+          <span class="dtry-go" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M9 6.1v11.8L19.2 12z"/></svg></span>
+          <span class="dtry-main">
+            <span class="dtry-t">جرّب</span>
+            <span class="dtry-s"><i aria-hidden="true"></i>عيادة روبي · ديمو مباشر، من غير تسجيل</span>
+          </span>
+        </span>
+        <span class="dtry-ecg" aria-hidden="true">
+          <svg viewBox="0 0 300 40" preserveAspectRatio="none" focusable="false">
+            <defs><filter id="dtryGlow" x="-10%" y="-120%" width="120%" height="340%"><feGaussianBlur stdDeviation="1.6"/></filter></defs>
+            <path d="M0 24 H92 Q98 24 100 20.4 Q103 17.4 106 20.4 Q108 24 114 24 H126 L130 27 L134 4 L139 32 L143 24 H166 Q174 24 177 18 Q181 13.6 185 18 Q188 24 198 24 H300" fill="none" stroke="#0f7a55" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".16" filter="url(#dtryGlow)"/>
+            <path d="M0 24 H92 Q98 24 100 20.4 Q103 17.4 106 20.4 Q108 24 114 24 H126 L130 27 L134 4 L139 32 L143 24 H166 Q174 24 177 18 Q181 13.6 185 18 Q188 24 198 24 H300" fill="none" stroke="#0f7a55" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+      </a>
+      <p class="dtry-hint">من غير تسجيل، ومن غير أي بيانات حقيقية.</p>
+    </div>
+
+    <div class="dpicks" role="group" aria-label="اختار منتج للتجربة">
+      <a class="dpick is-on" id="dpick-clinic" href="demo/roby-clinic.html" data-demo="demo/roby-clinic.html">
+        <span class="pmk sm" aria-hidden="true" style="background:#0F6398">C</span>
+        <span class="dpick-t"><b>عيادة روبي</b><i><span class="dpick-dot" aria-hidden="true"></span>متاح دلوقتي</i></span>
+      </a>
+      <div class="dpick is-soon" aria-disabled="true">
+        <span class="pmk sm" aria-hidden="true" style="background:#E11D48">D</span>
+        <span class="dpick-t"><b>وحدة الغسيل</b><i>قيد التجهيز</i></span>
+      </div>
+      <div class="dpick is-soon" aria-disabled="true">
+        <span class="pmk sm" aria-hidden="true" style="background:#0B3B5C">N</span>
+        <span class="dpick-t"><b>معمل نيو ستار</b><i>قيد التجهيز</i></span>
+      </div>
+      <div class="dpick is-soon" aria-disabled="true">
+        <span class="pmk sm" aria-hidden="true" style="background:#0E8570">Sh</span>
+        <span class="dpick-t"><b>شيبنج هب</b><i>قيد التجهيز</i></span>
+      </div>
+      <div class="dpick is-soon" aria-disabled="true">
+        <span class="pmk sm" aria-hidden="true" style="background:#1A8438">S</span>
+        <span class="dpick-t"><b>سوبر ماركت</b><i>قيد التجهيز</i></span>
+      </div>
+    </div>
+
+    <div class="dstage" id="dstage">
+      <div class="dframe">
+        <div class="dbar">
+          <span class="ddots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="durl" dir="ltr">demo/roby-clinic.html</span>
+          <span class="dstat" id="dstat"><i aria-hidden="true"></i><span>جاهز</span></span>
+        </div>
+        <div class="dscreen" id="dscreen">
+          <div class="dboot" id="dboot" role="img" aria-label="لقطة من ديمو عيادة روبي: سجل اليوم السريري">
+            <div class="dboot-veil">
+              <span class="dboot-lbl">الشاشة جاهزة</span>
+              <span class="dboot-hint">اضغط «جرّب» فوق، والديمو يشتغل هنا</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="dcap">ديمو عيادة روبي شغّال جوه الصفحة نفسها. الأربعة الباقيين لسه قيد التجهيز.</p>
+    </div>
+
+    <div class="dphone">
+      <a class="dshot" href="demo/roby-clinic.html" aria-label="افتح ديمو عيادة روبي">
+        <span class="dshot-bar" aria-hidden="true"><i></i>DEMO · عيادة روبي</span>
+        <img src="assets/img/demo-clinic-phone.jpg" alt="لقطة من ديمو عيادة روبي على الموبايل" width="390" height="760" loading="lazy" decoding="async">
+        <span class="dshot-fade" aria-hidden="true"></span>
+      </a>
+      <a class="btn btn-primary dphone-btn" href="demo/roby-clinic.html">جرّب بنفسك</a>
+    </div>
+  </div>
+</section>
 
 <section><div class="wrap">
   <div class="numbers">
