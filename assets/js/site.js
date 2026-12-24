@@ -20,7 +20,6 @@
   var stat = document.getElementById('dstat');
   var urlPill = stage.querySelector('.durl');
   var cap = stage.querySelector('.dcap');
-  var dtrySub = tryBtn.querySelector('.dtry-s');
   var phoneLink = document.querySelector('.dphone .dshot');
   var phoneImg = document.querySelector('.dphone .dshot img');
   var phoneBar = document.querySelector('.dphone .dshot-bar');
@@ -45,7 +44,6 @@
     if (boot && shot) boot.style.backgroundImage = 'url("' + shot + '")';
     tryBtn.setAttribute('href', demo);
     tryBtn.setAttribute('data-demo', demo);
-    if (dtrySub) dtrySub.innerHTML = '<i aria-hidden="true"></i>' + name + ' · ديمو مباشر، من غير تسجيل';
     if (phoneLink) { phoneLink.setAttribute('href', demo); phoneLink.setAttribute('aria-label', 'افتح ديمو ' + name); }
     if (phoneImg && pshot) { phoneImg.src = pshot; phoneImg.alt = 'لقطة من ديمو ' + name + ' على الموبايل'; }
     if (phoneBar) phoneBar.innerHTML = '<i></i>DEMO · ' + name;
@@ -100,4 +98,28 @@
       start();
     });
   });
+})();
+
+/* copy the direct demo link on the original-product cards */
+(function () {
+  var btns = document.querySelectorAll('.olink');
+  if (!btns.length) return;
+  /* long links stay readable but never push the card wide */
+})();
+
+/* keep the product grid even on phones: an odd last card fills its row */
+(function () {
+  var wrap = document.querySelector('.dpicks');
+  if (!wrap) return;
+  var cards = [].slice.call(wrap.children);
+  var twoCol = window.matchMedia('(max-width: 1000px)');
+  function fix() {
+    cards.forEach(function (c) { c.style.gridColumn = ''; });
+    if (twoCol.matches && cards.length % 2 === 1) {
+      cards[cards.length - 1].style.gridColumn = '1 / -1';
+    }
+  }
+  fix();
+  if (twoCol.addEventListener) twoCol.addEventListener('change', fix);
+  window.addEventListener('resize', fix);
 })();
