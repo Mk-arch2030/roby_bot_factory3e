@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Reem+Kufi:wght@400;500;600&family=Unbounded:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/site.css?v=37">
+<link rel="stylesheet" href="assets/css/site.css?v=39">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"ROBY Bot Factory","alternateName":"مصنع الروبي","url":"https://mk-arch2030.github.io/roby_bot_factory3e/","logo":"https://mk-arch2030.github.io/roby_bot_factory3e/assets/img/mark.svg","email":"abozoz2013.mk@gmail.com","description":"أنظمة برمجية صغيرة للعيادات ووحدات الغسيل الكلوي والمعامل والكاشير."}</script>
 </head>
 <body>
@@ -103,11 +103,11 @@
     </div>
 
     <div class="dtrywrap">
-      <a class="dtry" id="dtry" href="demo/roby-clinic.html" data-demo="demo/roby-clinic.html" aria-controls="dstage">
+      <a class="dtry" id="dtry" href="#demo" aria-controls="dpicks">
         <span class="dtry-row">
           <span class="dtry-go" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M9 6.1v11.8L19.2 12z"/></svg></span>
           <span class="dtry-main">
-            <span class="dtry-t">جرّب</span>
+            <span class="dtry-t">جرب ديمو سريع</span>
           </span>
         </span>
         <span class="dtry-ecg" aria-hidden="true">
@@ -122,10 +122,6 @@
     </div>
 
     <div class="dpicks" role="group" aria-label="اختار منتج للتجربة">
-      <a class="dpick is-on" id="dpick-clinic" href="demo/roby-clinic.html" data-demo="demo/roby-clinic.html" data-name="عيادة روبي" data-shot="assets/img/demo-clinic-wide.jpg" data-pshot="assets/img/demo-clinic-phone.jpg">
-        <span class="pmk sm" aria-hidden="true" style="background:#0F6398">C</span>
-        <span class="dpick-t"><b>عيادة روبي</b><i><span class="dpick-dot" aria-hidden="true"></span>متاح دلوقتي</i></span>
-      </a>
       <a class="dpick is-on" id="dpick-unit" href="demo/roby-unit.html" data-demo="demo/roby-unit.html" data-name="وحدة الغسيل" data-shot="assets/img/demo-unit-wide.jpg" data-pshot="assets/img/demo-unit-phone.jpg">
         <span class="pmk sm" aria-hidden="true" style="background:#E11D48">D</span>
         <span class="dpick-t"><b>وحدة الغسيل</b><i><span class="dpick-dot" aria-hidden="true"></span>متاح دلوقتي</i></span>
@@ -148,14 +144,14 @@
       <div class="dframe">
         <div class="dbar">
           <span class="ddots" aria-hidden="true"><i></i><i></i><i></i></span>
-          <span class="durl" dir="ltr">demo/roby-clinic.html</span>
+          <span class="durl" dir="ltr">—</span>
           <span class="dstat" id="dstat"><i aria-hidden="true"></i><span>جاهز</span></span>
         </div>
         <div class="dscreen" id="dscreen">
-          <div class="dboot" id="dboot" role="img" aria-label="لقطة من ديمو عيادة روبي: سجل اليوم السريري">
+          <div class="dboot" id="dboot" role="img" aria-label="شاشة الديمو — لسه فاضية">
             <div class="dboot-veil">
               <span class="dboot-lbl">الشاشة جاهزة</span>
-              <span class="dboot-hint">اضغط «جرّب» فوق، والديمو يشتغل هنا</span>
+              <span class="dboot-hint">اختار منتج من الكروت فوق، والديمو يشتغل هنا</span>
             </div>
           </div>
         </div>
@@ -163,13 +159,13 @@
       <p class="dcap">الديمو شغّال جوه الصفحة نفسها. اللي لسه قيد التجهيز بيتفعّل واحد ورا التاني.</p>
     </div>
 
-    <div class="dphone">
-      <a class="dshot" href="demo/roby-clinic.html" aria-label="افتح ديمو عيادة روبي">
-        <span class="dshot-bar" aria-hidden="true"><i></i>DEMO · عيادة روبي</span>
-        <img src="assets/img/demo-clinic-phone.jpg" alt="لقطة من ديمو عيادة روبي على الموبايل" width="390" height="760" loading="lazy" decoding="async">
+    <div class="dphone is-idle">
+      <a class="dshot" href="#demo" aria-label="ديمو المنتج المختار">
+        <span class="dshot-bar" aria-hidden="true"><i></i>DEMO</span>
+        <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="لقطة من ديمو المنتج المختار على الموبايل" width="390" height="760" loading="lazy" decoding="async">
         <span class="dshot-fade" aria-hidden="true"></span>
       </a>
-      <a class="btn btn-primary dphone-btn" href="demo/roby-clinic.html">جرّب بنفسك</a>
+      <a class="btn btn-primary dphone-btn" href="#demo">جرّب بنفسك</a>
     </div>
   </div>
 </section>
